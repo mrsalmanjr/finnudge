@@ -1,0 +1,6 @@
+date,description,amount,type,merchant,category
+2026-05-01,Starbucks Coffee,5.50,debit,Starbucks,dining
+2026-05-02,Amazon.com,45.00,debit,Amazon,shopping
+2026-05-03,Salary Deposit,3000.00,credit,Company Inc,salary
+2026-05-04,Netflix Subscription,15.99,debit,Netflix,subscriptions
+2026-05-05,Uber Trip,12.00,debit,Uber,transport
